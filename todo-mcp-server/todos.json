@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1781206656192",
+    "title": "Sprav úlohu",
+    "priority": "high",
+    "done": true,
+    "createdAt": "2026-06-11T19:37:36.192Z",
+    "completedAt": "2026-06-11T19:38:14.470Z"
+  },
+  {
+    "id": "1781206665241",
+    "title": "Ozvi sa čo ďalej",
+    "priority": "low",
+    "done": false,
+    "createdAt": "2026-06-11T19:37:45.241Z"
+  }
+]

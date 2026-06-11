@@ -1,0 +1,14 @@
+{
+  "name": "todo-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server pre správu To-Do zoznamu",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "server": "node src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
